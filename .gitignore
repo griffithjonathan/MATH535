@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.vite/
+*.local
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# Personal class materials (PDFs)
+raw_materials/homework/
+raw_materials/notes/
+raw_materials/workbook/
